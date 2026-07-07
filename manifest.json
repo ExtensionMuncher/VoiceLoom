@@ -1,0 +1,11 @@
+{
+    "display_name": "Voice Loom",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "ExtensionMuncher",
+    "version": "0.9.1",
+    "homePage": ""
+}
